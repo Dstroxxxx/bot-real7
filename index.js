@@ -1,6 +1,13 @@
 
 const Discord = require("discord.js")
-const config = require("./token.json")
+const config = {
+  token: process.env.DISCORD_TOKEN,
+  owner: process.env.OWNER_ID,
+  dono: process.env.DONO_ID,
+  senha: process.env.SENHA,
+  setdono: "setado"
+}
+
 const client = new Discord.Client({ 
   intents: [ 
     Discord.GatewayIntentBits.Guilds,
