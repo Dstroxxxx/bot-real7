@@ -1,5 +1,5 @@
 const { EmbedBuilder, AuditLogEvent, AttachmentBuilder } = require("discord.js");
-const { JsonDatabase } = require("wio.db");
+const { JsonDatabase } = require("../../Lib/JsonDatabase");
 const fs = require("fs");  // Para manipulação de arquivos
 
 const dbc = new JsonDatabase({ databasePath: "./json/botconfig.json" });

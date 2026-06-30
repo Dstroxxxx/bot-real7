@@ -1,5 +1,5 @@
 const Discord = require("discord.js")
-const { JsonDatabase } = require("wio.db")
+const { JsonDatabase } = require("../../Lib/JsonDatabase")
 const dbe = new JsonDatabase({ databasePath: "./json/emojis.json"})
 const dbc = new JsonDatabase({ databasePath: "./json/botconfig.json"})
 module.exports = {

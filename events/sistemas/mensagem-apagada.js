@@ -1,5 +1,5 @@
 const { EmbedBuilder, ActionRowBuilder, AttachmentBuilder, ButtonBuilder, StringSelectMenuBuilder, ModalBuilder, TextInputBuilder } = require("discord.js");
-const { JsonDatabase } = require("wio.db");
+const { JsonDatabase } = require("../../Lib/JsonDatabase");
 module.exports = {
     name: "messageDelete",
     run: async (message) => {

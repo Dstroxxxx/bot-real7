@@ -1,5 +1,5 @@
 const { EmbedBuilder } = require("discord.js");
-const { JsonDatabase } = require("wio.db");
+const { JsonDatabase } = require("../../Lib/JsonDatabase");
 
 const dbc = new JsonDatabase({ databasePath: "./json/botconfig.json" });
 

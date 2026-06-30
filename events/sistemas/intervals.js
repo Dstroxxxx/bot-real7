@@ -1,5 +1,5 @@
 const { EmbedBuilder, ActionRowBuilder, ButtonBuilder, StringSelectMenuBuilder, ModalBuilder, TextInputBuilder} = require("discord.js")
-const { JsonDatabase } = require("wio.db")
+const { JsonDatabase } = require("../../Lib/JsonDatabase")
 const dbp = new JsonDatabase({ databasePath: "./json/personalizados.json"})
 const dbu = new JsonDatabase({ databasePath: "./json/rankUsers.json"})
 const dbe = new JsonDatabase({ databasePath: "./json/emojis.json"})

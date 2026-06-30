@@ -1,6 +1,6 @@
 const Discord = require("discord.js")
 const { ApplicationCommandOptionType, ApplicationCommandType, EmbedBuilder, ButtonBuilder, ActionRowBuilder } = require("discord.js")
-const { JsonDatabase } = require("wio.db")
+const { JsonDatabase } = require("../../Lib/JsonDatabase")
 const dbp = new JsonDatabase({ databasePath: "./json/perms.json"})
 const pkg = new JsonDatabase({ databasePath: "./package.json"})
 const dbe = new JsonDatabase({ databasePath: "./json/emojis.json"})
