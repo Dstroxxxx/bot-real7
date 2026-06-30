@@ -1,5 +1,5 @@
 const { EmbedBuilder, ActionRowBuilder, ButtonBuilder, ApplicationCommandType, ApplicationCommandOptionType, AttachmentBuilder } = require("discord.js")
-const { JsonDatabase, } = require("wio.db");
+const { JsonDatabase, } = require("../../Lib/JsonDatabase");
 const Discord = require("discord.js")
 const dbc = new JsonDatabase({ databasePath:"./json/botconfig.json" });
 const dbcar = new JsonDatabase({ databasePath:"./json/carrinho.json" });

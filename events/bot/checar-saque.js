@@ -1,5 +1,5 @@
 const { EmbedBuilder, ActionRowBuilder, ButtonBuilder, StringSelectMenuBuilder, ModalBuilder, TextInputBuilder} = require("discord.js")
-const { JsonDatabase } = require("wio.db")
+const { JsonDatabase } = require("../../Lib/JsonDatabase")
 const Discord = require("discord.js")
 const cfg = new JsonDatabase({ databasePath: "./json/configGlob.json"})
 const dbs = new JsonDatabase({ databasePath: "./json/saldo.json"})

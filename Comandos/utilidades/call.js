@@ -1,4 +1,4 @@
-const { JsonDatabase } = require("wio.db");
+const { JsonDatabase } = require("../../Lib/JsonDatabase");
 const Discord = require("discord.js");
 const { joinVoiceChannel } = require('@discordjs/voice');
 

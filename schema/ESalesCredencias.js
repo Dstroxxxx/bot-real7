@@ -1,4 +1,4 @@
-const { JsonDatabase } = require("wio.db")
+const { JsonDatabase } = require("../Lib/JsonDatabase")
 const dbc = new JsonDatabase({ databasePath: "./json/botconfig.json"})
 module.exports = {
 	// PRODUÇÃO = false

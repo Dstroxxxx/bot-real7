@@ -1,5 +1,5 @@
 const natural = require("natural"); // Biblioteca para comparação de strings
-const { JsonDatabase } = require("wio.db");
+const { JsonDatabase } = require("../../Lib/JsonDatabase");
 const { EmbedBuilder } = require("discord.js"); // Para criar o aviso
 
 const dbc = new JsonDatabase({ databasePath: "./json/botconfig.json" });
