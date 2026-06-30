@@ -1,0 +1,93 @@
+{
+    "pagamentos": {
+        "acess_token": "",
+        "tempo": 10,
+        "sistema": "ON",
+        "blockbank": [
+            "inter",
+            "picpay"
+        ],
+        "semiauto": {
+            "chave": "4b6118dd-6df9-46ce-b034-bf7417b89aea",
+            "tipo": "Aleatoria",
+            "qrcode": "https://cdn.discordapp.com/attachments/1518734352391868427/1521365675963322409/Screenshot_20260522_221401_NGCASH_1779498948745.jpg?ex=6a4491b2&is=6a434032&hm=8d689a750657ad94a793be467eb278c74152cfa420537a25844dd0c8f1b00b7d&"
+        },
+        "sistema_semiauto": "ON",
+        "sistema_auto": "OFF",
+        "acess_token_tipo": "maior",
+        "sistema_efi": "OFF",
+        "certificado": "",
+        "secret_id": "",
+        "chavepix": "",
+        "secret_token": "",
+        "efiblocks": []
+    },
+    "sugest": {
+        "certo": "✅",
+        "errado": "❌",
+        "sistema": "OFF",
+        "channel": ""
+    },
+    "color": "#2a2d31",
+    "autolock": {
+        "hr1": "23:00",
+        "hr2": "07:00",
+        "sistema": "ON",
+        "canais": [
+            "1518726774345830550"
+        ]
+    },
+    "autorepost": {
+        "hr": "01:43",
+        "sistema": "OFF"
+    },
+    "automsg": {
+        "sistema": "ON",
+        "canais": []
+    },
+    "canais": {
+        "feedback": "1518726843598110992",
+        "vendas_public": "1518726843598110992",
+        "vendas_privado": "1518734352391868427",
+        "cargo_cliente": "1518733838954528960",
+        "cargo_staff": "1518733483105718272",
+        "sistema_carrinho": "ON"
+    },
+    "nmr1": 0,
+    "nmr2": 15,
+    "autorole": {
+        "sistema": "OFF",
+        "cargos": []
+    },
+    "hierarquia": {
+        "tirarcargo": "ON",
+        "sistema": "OFF",
+        "cargos": []
+    },
+    "boasvindas": {
+        "sistema": "ON",
+        "msg": "",
+        "canal": ""
+    },
+    "auth": {
+        "secret": "",
+        "clientid": "",
+        "redirect": "",
+        "url": "",
+        "role": "",
+        "webhooks": {},
+        "req": "ON"
+    },
+    "logs": {
+        "entrada": {
+            "entrou": "",
+            "saiu": ""
+        }
+    },
+    "esales": {
+        "secret_id": "",
+        "secret_token": "",
+        "certificado": "",
+        "chavepix": ""
+    }
+}
